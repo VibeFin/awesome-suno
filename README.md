@@ -17,6 +17,7 @@ A curated list of awesome projects, libraries, and resources related to Suno AI 
 - **[gcui-art/suno-api](https://github.com/gcui-art/suno-api)** - Official API wrapper to call Suno's music generation AI, easily integrate into agents like GPTs
 - **[Suno-API/Suno-API](https://github.com/Suno-API/Suno-API)** - Unofficial Suno AI API based on Golang. Supports generating songs, lyrics, and OpenAI Chat
 - **[MelohubAI/suno-ai-proxy](https://github.com/MelohubAI/suno-ai-proxy)** - Unofficial Suno AI Node.js API proxy
+- **[runapi-ai/suno-sdk](https://github.com/runapi-ai/suno-sdk)** - Multi-language SDK for submitting and tracking Suno music generation jobs from JavaScript, Ruby, Go, and Python
 
 ## Unofficial API Wrappers
 
