@@ -53,6 +53,7 @@ A curated list of awesome projects, libraries, and resources related to Suno AI 
 - **[igolaizola/musikai](https://github.com/igolaizola/musikai)** - Automation suite to generate and publish music using AI
 - **[sanxianxiaohuntun/SunoMusic](https://github.com/sanxianxiaohuntun/SunoMusic)** - LangBot plugin for music generation based on Suno API
 - **[wangxyd/nicesuno](https://github.com/wangxyd/nicesuno)** - ChatGPT-on-WeChat plugin for creating music with Suno
+- **[AceDataCloud/SunoMCP](https://github.com/AceDataCloud/SunoMCP)** - MIT-licensed MCP server for Suno music and lyrics, with task lookup through the metered Ace Data Cloud API
 
 ## Applications & Tools
 
